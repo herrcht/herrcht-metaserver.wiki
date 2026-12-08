@@ -3,7 +3,7 @@
 #### 🇺🇸 English
 * [Overview & Publishing Guide](Home#-english)
 * [slug.json & Server Documents](Server-Specification-and-Governance)
-* [Rules vs. ToS vs. Code of Conduct](Server-Specification-and-Governance#difference-between-rules-terms-of-service-and-code-of-conduct)
+* [Rules vs. ToS vs. Code of Conduct](Server-Specification-and-Governance#3-difference-between-rules-terms-of-service-and-code-of-conduct)
 
 #### 🇧🇷 Português
 * [Visão Geral & Como Publicar](Home#-português)
