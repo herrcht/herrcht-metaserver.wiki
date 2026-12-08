@@ -1,6 +1,6 @@
 # Herrcht Metaserver Wiki
 
-[ 🇺🇸 English ](#english) | [ 🇧🇷 Português ](#português)
+[ 🇺🇸 English ](#-english) | [ 🇧🇷 Português ](#-português)
 
 ---
 
