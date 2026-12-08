@@ -56,3 +56,14 @@ Because each server is operated independently, administrators should configure t
 * **`homepageUrl` (`HERRCHT_LINK_HOMEPAGE`):** The main website, portal, forum, or Discord/Matrix landing page for the server or hosting community.
 * **`termsOfServiceUrl` (`HERRCHT_LINK_TOS`):** The formal legal agreement governing account usage, service availability, data handling, and liability on that instance.
 * **`codeOfConductUrl` (`HERRCHT_LINK_COC`):** The behavioral and ethical standards expected from players and staff in social interactions.
+
+## 3. Difference Between Rules, Terms of Service, and Code of Conduct
+
+Although related, these three documents serve distinct purposes in an independent multiplayer instance:
+
+| Aspect | Server Rules (`rules.md`) | Code of Conduct (`codeOfConductUrl`) | Terms of Service (`termsOfServiceUrl`) |
+| --- | --- | --- | --- |
+| **Primary Focus** | **In-game mechanics & fair play** | **Human behavior & community ethics** | **Legal rights, liability & service terms** |
+| **What it Covers** | Multi-accounting, scripting/botting, bug exploitation, account sharing, alliance/war limits. | Harassment, hate speech, doxxing, spam, respectful communication in chats/forums. | Account ownership, right to terminate accounts, data privacy/LGPD/GDPR, uptime disclaimers, monetization/donations. |
+| **Target Audience** | Players interacting with game systems. | Players, moderators, and administrators interacting socially. | Account holders and the entity/admin operating the server. |
+| **Enforcement** | In-game penalties (warnings, resource rollbacks, temporary/permanent game bans). | Communication mutes, community bans, moderation actions. | Account suspension/deletion and legal limitation of liability. |
